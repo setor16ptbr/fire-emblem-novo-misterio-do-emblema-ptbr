@@ -1,0 +1,275 @@
+================================================================================
+
+     ####  #####  #####   ###   ####        #     ###
+    #      #        #    #   #  #   #      ##    #
+     ###   ###      #    #   #  ####        #    ####
+        #  #        #    #   #  #  #        #    #   #
+    ####   #####    #     ###   #   #      ###    ###
+
+                          S E T O R   1 6
+                 traduções de jogos para o português
+
+================================================================================
+
+                 FIRE EMBLEM: NOVO MISTÉRIO DO EMBLEMA
+                Fire Emblem: New Mystery of the Emblem
+                    tradução para o português do Brasil
+                              versão 0.9.0
+                         25 de dezembro de 2026
+
+================================================================================
+ ÍNDICE
+================================================================================
+
+  1. O jogo
+  2. Sobre esta tradução
+  3. O que você precisa
+  4. Como aplicar o patch
+  5. Notas de tradução (para puristas)
+  6. Problemas conhecidos e limitações
+  7. Detalhes técnicos
+  8. Uso de inteligência artificial
+  9. Créditos e agradecimentos
+ 10. Histórico de versões
+ 11. Aviso legal
+
+================================================================================
+ 1. O JOGO
+================================================================================
+
+  Título .......... Fire Emblem: New Mystery of the Emblem (no Japão, Fire
+                    Emblem: Shin Monshou no Nazo ~Hikari to Kage no Eiyuu~,
+                    新・紋章の謎 ～光と影の英雄～)
+  Plataforma ...... Nintendo DS
+  Produção ........ Intelligent Systems; publicado pela Nintendo (2010)
+  Gênero .......... RPG tático
+  Versão base ..... japonesa, Rev 1 (o jogo só saiu no Japão)
+
+  Marth derrotou Medeus e virou o herói do continente. A paz dura pouco: o
+  amigo Hardin, agora imperador de Archanea, põe todos em guerra outra vez.
+  Ao lado de Marth luta um personagem criado por você, que entra para a
+  guarda de Altea ainda como aprendiz.
+
+  É a continuação de Shadow Dragon e a nova versão de Mystery of the Emblem,
+  de 1994, do Super Famicom.
+
+================================================================================
+ 2. SOBRE ESTA TRADUÇÃO
+================================================================================
+
+  Todo o texto do jogo está em português, mais de 6 mil mensagens:
+
+    - prólogo, capítulos, capítulos extras e Crônicas de Archanea;
+    - conversas da base, apoios, casas, lojas e finais dos personagens;
+    - tutoriais, menus, itens, armas, magias, classes, descrições e
+      Enciclopédia;
+    - os gráficos com texto, em mais de 380 arquivos: tela-título, menus,
+      títulos de capítulo, faixas de turno, combate, cartões de tutorial,
+      Enciclopédia, conexão, Fim de Jogo e Fim.
+
+  O teclado de nomes ganhou letras e acentos do português, e o índice da
+  Enciclopédia vai de A a Z.
+
+  A tradução é nova, feita do zero a partir do japonês. O patch em inglês do
+  grupo The Heroes of Shadow foi consultado para comparar o sentido das
+  falas. Nenhum texto, fonte ou gráfico dele entrou aqui.
+
+================================================================================
+ 3. O QUE VOCÊ PRECISA
+================================================================================
+
+  A ROM japonesa original, Rev 1, sem nenhum patch:
+
+    Fire Emblem: Shin Monshou no Nazo ~Hikari to Kage no Eiyuu~ (Japan)
+    Arquivo .nds, 134.217.728 bytes (128 MiB)
+      CRC32 : 2DA8A814
+      MD5   : 76a346e915e2bae57432b166ca7b74e6
+      SHA-1 : c724754fb09800833e9aceb2022fa100475b4369
+
+  ATENÇÃO: existem duas ROMs japonesas do jogo. A Rev 0 (CRC32 B6AF36B5), que
+  é a usada pelo patch em inglês, NÃO serve. Confira o CRC32 do seu arquivo
+  antes de aplicar (por exemplo, no site https://www.romhacking.net/hash/ ou
+  com qualquer programa de checksum).
+
+  ROM "trimmed" (cortada) ou já traduzida para outro idioma também não serve.
+  Se a ROM estiver em .zip ou .7z, extraia o .nds antes.
+
+================================================================================
+ 4. COMO APLICAR O PATCH
+================================================================================
+
+  Arquivo:
+  Fire Emblem - Shin Monshou no Nazo (Japan) (Rev 1) [PT-BR v0.9.0] (Setor 16).bps
+
+    - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
+      Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
+      em "Apply patch". O site baixa a ROM traduzida.
+    - Flips (Floating IPS), em qualquer sistema: "Apply Patch", escolha o
+      .bps, a ROM original e onde salvar a traduzida.
+
+  Depois de aplicar, a ROM traduzida deve ter:
+
+      Tamanho : 134.217.728 bytes
+      CRC32   : 9CD14FE6
+      SHA-1   : bdebb1eef4859b337d91b1dd3dd00712b319da2a
+
+  Abra a ROM no emulador. A tela-título deve mostrar "Novo Mistério do
+  Emblema" e, embaixo, "Tradução: Setor 16".
+
+  Saves: comece um jogo novo. O uso de um save (.sav) da versão japonesa ou da
+  inglesa não foi testado. Se for tentar, guarde uma cópia antes. Estados
+  salvos do emulador, feitos em outra ROM, não servem.
+
+================================================================================
+ 5. NOTAS DE TRADUÇÃO (PARA PURISTAS)
+================================================================================
+
+  5.1 Regras gerais
+
+    - O japonês decide os fatos. O inglês dos fãs serviu para comparar e, às
+      vezes, para achar um jeito mais natural de dizer.
+    - Nomes de personagens e de lugares seguem a grafia ocidental oficial da
+      série, e não a do patch em inglês. Os personagens que não têm nome
+      oficial seguem os nomes internos da própria ROM.
+    - Nomes, itens e siglas são os mesmos da nossa tradução de Dragão das
+      Sombras.
+    - As armas que existem no Fire Emblem Heroes, o único jogo da série com
+      tradução oficial em português do Brasil, seguem o nome dele. Duas
+      exceções ficam com o japonês: Tomo de Katarina e Machado de Legion.
+
+  5.2 O seu personagem
+
+    No japonês, o homem e a mulher não falam igual. O homem é seco e direto. A
+    mulher é firme do mesmo jeito, mais calorosa com os colegas e mais
+    cerimoniosa com os veteranos. Seguimos as duas versões.
+
+  5.3 Vozes
+
+    Athena ................ Não tem sotaque. Como no japonês, usa frases curtas
+                            e secas e diz o próprio nome no lugar de "eu".
+    Tiki .................. Marth é "maninho", porque em japonês ela o chama de
+                            irmão mais velho. Bantu é "vovô".
+
+  5.4 Dificuldade
+
+    Depois do Lunático existe outro nível, em que os inimigos sempre atacam
+    primeiro. No japonês, só um apóstrofo separa os dois nomes. Aqui ele se
+    chama "Lunático Reverso".
+
+  5.5 Classes
+
+    O jogo tinha um nome só para homens e mulheres. Agora são Arqueira,
+    Atiradora, Cavaleira, Maga, Mestra Esp., Paladina, Sábia e Sacerdotisa,
+    entre outras, quando a personagem é mulher.
+
+  5.6 Siglas e menus
+
+    A tela é pequena e várias palavras precisaram de abreviação: PV (pontos
+    de vida), For, Mag, Hab, Vel, Sor, Def, Res, Mov, Alc, Atq, Prec, Esq,
+    Crít e Nv. Nomes longos também são abreviados: "Esp. ferro",
+    "Cav. Pégaso".
+
+  5.7 O que fica como no original
+
+    - O nome FIRE EMBLEM no logo e os créditos da equipe.
+
+================================================================================
+ 6. PROBLEMAS CONHECIDOS E LIMITAÇÕES
+================================================================================
+
+  - O jogo ainda não foi zerado do começo ao fim com a tradução nem testado
+    em um DS de verdade. Quatro capítulos foram jogados, sem problemas.
+  - O jogo sem fio entre dois aparelhos não foi testado. Os textos longos com o
+    nome do personagem usam uma área de memória do código de Wi-Fi.
+  - As telas de conexão foram traduzidas, mas não vistas em funcionamento.
+    O serviço on-line oficial do DS foi encerrado em 2014.
+  - O patch não mexe na proteção contra cópia do jogo. Em flashcart, o
+    comportamento não foi testado.
+
+  Qualquer bug, texto cortado ou travamento, é só avisar em
+  https://github.com/setor16ptbr/fire-emblem-novo-misterio-do-emblema-ptbr/issues
+  e contar:
+    - onde estava e o que fez antes;
+    - se puder, um print e o save (.sav) ou o estado salvo do emulador.
+
+================================================================================
+ 7. DETALHES TÉCNICOS
+================================================================================
+
+  - O texto fica em 92 arquivos comprimidos. Eles foram extraídos, traduzidos
+    e montados de novo no mesmo formato.
+  - A ROM traduzida tem o mesmo tamanho da original.
+  - As letras latinas dos diálogos e as do logo vêm da versão americana de
+    Shadow Dragon, do mesmo estúdio. As que faltavam, como ã e õ, foram
+    desenhadas para esta tradução.
+  - O limite de tamanho das falas que levam o nome do personagem aumentou de
+    1.023 para 2.559 bytes.
+  - A placa de nome dos diálogos não corta mais as letras g, j, p, q, y e ç.
+  - Os nomes femininos das classes são textos novos, ligados aos registros
+    que o jogo já tinha para cada personagem.
+  - Um programa confere a largura de cada linha contra o espaço da tela em
+    que ela aparece.
+
+================================================================================
+ 8. USO DE INTELIGÊNCIA ARTIFICIAL
+================================================================================
+
+  Esta tradução foi feita com ajuda de IA, sob direção e revisão humana. A
+  divisão de trabalho foi esta:
+
+  Claude (Anthropic)
+    - Tradução e revisão do texto com japonês, inglês e português lado a
+      lado.
+    - Gráficos, ferramentas, montagem do patch e testes em emulador.
+
+  Direção e revisão humana (Epion, Setor 16)
+    - Decisões de nomes, tom e tratamento, aprovação das imagens e testes
+      jogando.
+
+================================================================================
+ 9. CRÉDITOS E AGRADECIMENTOS
+================================================================================
+
+  SETOR 16
+
+    Epion ........ tradução, direção do projeto, revisão, decisões de
+                   nomes e testes
+
+  REFERÊNCIAS
+
+    The Heroes of Shadow
+                   patch em inglês (v3.01), consultado para comparação
+
+  FERRAMENTAS
+
+    melonDS e ferramentas próprias em Python
+
+  AGRADECIMENTOS
+
+    Intelligent Systems e Nintendo ............. pelo jogo
+
+================================================================================
+ 10. HISTÓRICO DE VERSÕES
+================================================================================
+
+  v0.9.0 (25/12/2026)
+    - Primeira versão. Todo o texto e os gráficos com texto em português;
+      teclado de nomes com acentos; classes no feminino.
+
+================================================================================
+ 11. AVISO LEGAL
+================================================================================
+
+  Esta é uma tradução de fã, sem fins lucrativos e sem relação com a
+  Nintendo ou a Intelligent Systems. Fire Emblem e todo o conteúdo do jogo
+  pertencem aos seus donos.
+
+  Este pacote contém só o patch: nenhuma ROM. Não pedimos nem distribuímos
+  ROMs. Use o patch com um cartucho que você tenha.
+
+  O patch é livre para distribuição, desde que inalterado e com este
+  LEIAME. Não venda.
+
+================================================================================
+                              Setor 16 · 2026
+================================================================================
