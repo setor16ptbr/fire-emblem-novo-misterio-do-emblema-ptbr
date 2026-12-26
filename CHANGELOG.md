@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## v0.9.2 (26/12/2026)
+
+- Nomes acertados com os outros Fire Emblem do Setor 16: MacLear (era Maclir),
+  Conde Owend (era Owen), Ladrões Justos (eram Honrados) e Espada femínea.
+- O comando de jogar um item fora agora é "Descar." (Descartar), e não "Largar", no
+  menu, no tutorial e nos dois cartões que mostram esse menu.
+
 ## v0.9.1 (26/12/2026)
 
 - Todos os diálogos conferidos com o japonês, cena por cena: 76 correções, em 100 textos.

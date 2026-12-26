@@ -57,7 +57,7 @@ patch em inglês. Ela **não** serve aqui.
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.nds`, 134.217.728 bytes) | `2DA8A814` | `c724754fb09800833e9aceb2022fa100475b4369` |
-| Traduzida v0.9.1 (134.217.728 bytes) | `C8C100AB` | `7a62b077aa8bd5f643d374c8ddc8e6065bed0669` |
+| Traduzida v0.9.2 (134.217.728 bytes) | `99FCE994` | `1f385f0b89ad44fbdd436f33f7fa4099a05c9c2b` |
 
 Aplique o `.bps` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 (no navegador) ou o Flips. O passo a passo está no LEIAME.
