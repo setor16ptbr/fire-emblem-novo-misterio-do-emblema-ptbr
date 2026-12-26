@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## v0.9.1 (26/12/2026)
+
+- Todos os diálogos conferidos com o japonês, cena por cena: 76 correções, em 100 textos.
+- Sentido corrigido em falas da história, dos apoios e da base.
+- Masculino e feminino acertados nas falas com o avatar homem e mulher.
+- Frases ambíguas ou presas ao japonês reescritas.
+- Gráficos e menus não mudaram.
+
 ## v0.9.0 (25/12/2026)
 
 - Primeira versão.
