@@ -1,5 +1,13 @@
 # Histórico de versões
 
+## v1.0 (01/01/2027)
+
+- O objeto da história agora se chama "Emblema de Fogo", nas falas e no menu, onde
+  aparece como "Emb. Fogo". Fire Emblem continua no nome da série e do jogo.
+- Lugares, casas nobres e cargos com a mesma grafia em todo o jogo e nos outros
+  Fire Emblem do Setor 16.
+- Ao todo, 48 trocas de texto e um acerto na imagem do epílogo.
+
 ## v0.9.3 (31/12/2026)
 
 - O histórico de falas (botão R) cortava as linhas compridas e, em algumas cenas, travava o

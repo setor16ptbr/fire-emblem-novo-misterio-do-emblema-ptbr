@@ -14,8 +14,8 @@
                  FIRE EMBLEM: NOVO MISTÉRIO DO EMBLEMA
                 Fire Emblem: New Mystery of the Emblem
                     tradução para o português do Brasil
-                              versão 0.9.3
-                         31 de dezembro de 2026
+                              versão 1.0
+                         1 de janeiro de 2027
 
 ================================================================================
  ÍNDICE
@@ -99,7 +99,7 @@
 ================================================================================
 
   Arquivo:
-  Fire Emblem - Shin Monshou no Nazo (Japan) (Rev 1) [PT-BR v0.9.3] (Setor 16).bps
+  Fire Emblem - Shin Monshou no Nazo (Japan) (Rev 1) [PT-BR v1.0] (Setor 16).bps
 
     - No navegador: Rom Patcher JS (https://www.marcrobledo.com/RomPatcher.js/)
       Escolha a ROM original em "ROM file", o .bps em "Patch file" e clique
@@ -110,14 +110,18 @@
   Depois de aplicar, a ROM traduzida deve ter:
 
       Tamanho : 134.217.728 bytes
-      CRC32   : 4F73D682
-      SHA-1   : a9c4d795425dd1b5477c368c8baba28833589d52
+      CRC32   : 26FA0287
+      SHA-1   : 5824139bf8bddaaf81e766db059b1aa98335dc28
 
   Abra a ROM no emulador. A tela-título deve mostrar "Novo Mistério do
   Emblema" e, embaixo, "Tradução: Setor 16".
 
-  Saves: comece um jogo novo. O uso de um save (.sav) da versão japonesa ou da
-  inglesa não foi testado. Se for tentar, guarde uma cópia antes. Estados
+  Quem já joga a v0.9.3: o save (.sav) deve continuar valendo. Um save do
+  começo do jogo abriu e seguiu normalmente no emulador. Guarde uma cópia
+  antes e aplique o patch novo na ROM japonesa original, não na já traduzida.
+
+  Nos outros casos, comece um jogo novo. O uso de um save da versão japonesa ou
+  da inglesa não foi testado. Se for tentar, guarde uma cópia antes. Estados
   salvos do emulador, feitos em outra ROM, não servem.
 
 ================================================================================
@@ -171,14 +175,15 @@
 
   5.7 O que fica como no original
 
-    - O nome FIRE EMBLEM no logo e os créditos da equipe.
+    - O nome FIRE EMBLEM no logo e os créditos da equipe. Fire Emblem é o nome
+      da série; o objeto da história se chama Emblema de Fogo.
 
 ================================================================================
  6. PROBLEMAS CONHECIDOS E LIMITAÇÕES
 ================================================================================
 
-  - O jogo ainda não foi zerado do começo ao fim com a tradução nem testado
-    em um DS de verdade. Quatro capítulos de uma versão anterior foram
+  - O jogo ainda não foi jogado até o fim com a tradução, nem testado em um
+    DS de verdade. Quatro capítulos de uma versão anterior foram
     jogados, sem problemas. As conversas da base, os apoios, os finais e
     os Extras ainda não foram vistos jogando.
   - O jogo sem fio entre dois aparelhos não foi testado. Os textos longos com o
@@ -258,6 +263,14 @@
  10. HISTÓRICO DE VERSÕES
 ================================================================================
 
+  v1.0 (01/01/2027)
+    - O objeto da história agora se chama "Emblema de Fogo", nas falas e no
+      menu, onde aparece como "Emb. Fogo". Fire Emblem continua no nome da
+      série e do jogo.
+    - Lugares, casas nobres e cargos com a mesma grafia em todo o jogo e nos
+      outros Fire Emblem do Setor 16.
+    - Ao todo, 48 trocas de texto e um acerto na imagem do epílogo.
+
   v0.9.3 (31/12/2026)
     - O histórico de falas (botão R) cortava as linhas compridas e, em
       algumas cenas, travava o jogo, como na abertura do capítulo 3. Agora
@@ -301,5 +314,5 @@
   LEIAME. Não venda.
 
 ================================================================================
-                              Setor 16 · 2026
+                              Setor 16 · 2027
 ================================================================================
