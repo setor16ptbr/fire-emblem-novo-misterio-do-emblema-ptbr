@@ -1,5 +1,16 @@
 # Histórico de versões
 
+## v0.9.3 (31/12/2026)
+
+- O histórico de falas (botão R) cortava as linhas compridas e, em algumas cenas, travava o
+  jogo, como na abertura do capítulo 3. Agora mostra as linhas inteiras.
+- As oito mensagens de fim de jogo que saíam emendadas e passavam da tela agora cabem.
+- Falas com o apelido do personagem passavam do fim da caixa.
+- "Ladrões Justos" também nos dados salvos, que ainda mostravam o nome antigo.
+- O nome do jogo no menu do DS e do 3DS saiu do japonês.
+- 79 falas corrigidas na comparação com o japonês.
+- Boah e Frost agora são sempre Sacerdote, e não Bispo, como a classe deles no jogo.
+
 ## v0.9.2 (26/12/2026)
 
 - Nomes acertados com os outros Fire Emblem do Setor 16: MacLear (era Maclir),

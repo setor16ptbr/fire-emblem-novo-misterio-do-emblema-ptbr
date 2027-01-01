@@ -13,7 +13,7 @@ com um personagem criado por você: um cavaleiro ou uma cavaleira da guarda de M
 
 **[Baixar a versão mais recente (Releases)](../../releases/latest)**
 
-> **Aviso:** O jogo ainda não foi zerado do começo ao fim com a tradução nem testado em um DS de verdade. Quatro capítulos foram jogados, sem problemas. Qualquer bug, é só avisar: [abra uma issue](../../issues).
+> **Aviso:** O jogo ainda não foi zerado do começo ao fim com a tradução nem testado em um DS de verdade. Quatro capítulos de uma versão anterior foram jogados, sem problemas. As conversas da base, os apoios, os finais e os Extras ainda não foram vistos jogando. Qualquer bug, é só avisar: [abra uma issue](../../issues).
 
 O pacote traz o patch em BPS, o `LEIAME.txt` com todas as instruções e alguns
 prints. Nenhuma ROM é distribuída: você aplica o patch na sua própria ROM japonesa.
@@ -57,7 +57,7 @@ patch em inglês. Ela **não** serve aqui.
 | | CRC32 | SHA-1 |
 |---|---|---|
 | Original (`.nds`, 134.217.728 bytes) | `2DA8A814` | `c724754fb09800833e9aceb2022fa100475b4369` |
-| Traduzida v0.9.2 (134.217.728 bytes) | `99FCE994` | `1f385f0b89ad44fbdd436f33f7fa4099a05c9c2b` |
+| Traduzida v0.9.3 (134.217.728 bytes) | `4F73D682` | `a9c4d795425dd1b5477c368c8baba28833589d52` |
 
 Aplique o `.bps` com o [Rom Patcher JS](https://www.marcrobledo.com/RomPatcher.js/)
 (no navegador) ou o Flips. O passo a passo está no LEIAME.
@@ -93,4 +93,4 @@ Japanese script, with the in-game graphics redone in Portuguese. Download the BP
 from [Releases](../../releases/latest) and apply it to the clean Japanese ROM, **Rev 1**
 (CRC32 `2DA8A814`). The Rev 0 ROM used by the English patch will not work. The English fan
 translation by The Heroes of Shadow was used for reference only. Made with AI assistance
-(Claude) under human direction and review. The game has not been beaten from start to finish with the patch yet, nor tested on real hardware. Four chapters have been played without issues. No ROM is included.
+(Claude) under human direction and review. The game has not been beaten from start to finish with the patch yet, nor tested on real hardware. Four chapters of an earlier version were played without issues. Base conversations, supports, endings and Extras have not been seen in actual play yet. No ROM is included.
